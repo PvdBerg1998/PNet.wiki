@@ -9,7 +9,7 @@ Hardware used:
 - Windows 10.0.14393
 - Java 1.8.0_121
 
-All benchmarks can be found in [BenchMarkTest.java](https://github.com/PvdBerg1998/PNet/blob/master/src/test/nl/pvdberg/pnet/BenchmarkTest.java).
+All benchmarks can be found in [BenchMarkTest.java](https://github.com/PvdBerg1998/PNet/blob/master/src/test/java/nl/pvdberg/pnet/BenchmarkTest.java).
 
 Each benchmark will be run 3 times.
 
